@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<meta name="description" content="A static radar of pre-token DeFi protocols, ranked by an implied value computed from TVL, seven-day growth and age. No token, no price — a model, stated in full.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip-link" href="#board-heading">Skip to the board</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="radar-mark" aria-hidden="true"><span class="sweep"></span><span class="blip b1"></span><span class="blip b2"></span><span class="blip b3"></span></div>
+    <div class="masthead-text">
+      <p class="eyebrow">Pre-token protocol radar</p>
+      <h1>Token Radar</h1>
+      <p class="tagline">Every protocol with no token yet, ranked by what its TVL implies — not by hype.</p>
+    </div>
+    <dl class="masthead-meta" id="masthead-meta">
+      <div><dt>Snapshot date</dt><dd data-meta="as_of">—</dd></div>
+      <div><dt>Data source</dt><dd>DefiLlama protocol index</dd></div>
+      <div><dt>Model</dt><dd data-meta="model_version">—</dd></div>
+      <div><dt>Watchlist floor</dt><dd data-meta="floor">—</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main id="app" aria-busy="true">
+  <p class="loading">Loading the radar…</p>
+</main>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
